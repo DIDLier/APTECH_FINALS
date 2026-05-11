@@ -1,0 +1,99 @@
+:root {
+  --navy: #0f172a;
+  --navy-mid: #1e293b;
+  --accent: #38bdf8;
+  --accent-dark: #0284c7;
+  --light-bg: #f1f5f9;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--light-bg);
+  color: var(--navy);
+}
+
+/* Hero */
+.hero-section {
+  background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 100%);
+  min-height: 90vh;
+  padding: 4rem 0;
+}
+
+/* Accent Button */
+.btn-accent {
+  background-color: var(--accent);
+  color: var(--navy);
+  border: none;
+  font-weight: 600;
+  transition: background 0.2s ease, transform 0.1s;
+}
+.btn-accent:hover {
+  background-color: var(--accent-dark);
+  color: white;
+  transform: translateY(-2px);
+}
+
+/* Avatar */
+.avatar-circle {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--accent), var(--accent-dark));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 32px rgba(56,189,248,0.3);
+}
+.avatar-initials {
+  font-size: 4rem;
+  font-weight: 800;
+  color: var(--navy);
+}
+
+/* Skill Card */
+.skill-card {
+  background: white;
+  border: 1px solid #e2e8f0;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  cursor: default;
+}
+.skill-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(15,23,42,0.1) !important;
+}
+
+/* Accent Line */
+.accent-line {
+  width: 60px;
+  height: 4px;
+  background: var(--accent);
+  border-radius: 2px;
+}
+
+/* Navbar Active */
+.nav-link.active {
+  color: var(--accent) !important;
+}
+
+/* Form Focus */
+.form-control:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 0.2rem rgba(56,189,248,0.25);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero-section {
+    padding: 3rem 1rem;
+    text-align: center;
+  }
+  .display-3 {
+    font-size: 2.2rem;
+  }
+}
